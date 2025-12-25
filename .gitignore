@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# IDE Settings (PyCharm/IntelliJ)
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+# (Often ignored if files are large; remove if you want to track them)
+data/
+models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
